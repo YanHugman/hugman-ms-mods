@@ -48,7 +48,7 @@ OS 1.13 only.
 
 ### +Drive FSI (free space indicator) 1.0
 
-Download: [+drive-fsi-1.0.elemod](https://github.com/YanHugman/elektron-ms-mods/releases/latest/download/%2Bdrive-fsi-1.0.elemod)
+Download: [drive-fsi-1.0.elemod](https://github.com/YanHugman/elektron-ms-mods/releases/latest/download/drive-fsi-1.0.elemod)
 
 Shows the free space of the +Drive (for example +D:957MB) in a strip under the header in view of the sample browser.
 
