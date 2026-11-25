@@ -32,6 +32,8 @@ All mods were tested on my own Model:Samples running OS 1.13.
 
 ### Project name 2.2
 
+Download: [project-name-2.2.elemod](elemod/project-name-2.2.elemod)
+
 The name of the current project is shown at the top left of the main screen as a number and a name (for example, 01:STOCK).
 
 <img src="media/project-name-01.png" alt="Project name" width="265">
@@ -46,6 +48,8 @@ OS 1.13 only.
 
 ### +Drive FSI (free space indicator) 1.0
 
+Download: [+drive-fsi-1.0.elemod](elemod/%2Bdrive-fsi-1.0.elemod)
+
 Shows the free space of the +Drive (for example +D:957MB) in a strip under the header in view of the sample browser.
 
 <img src="media/%2Bdrive_fsc-01.png" alt="+Drive FSI (free space indicator)" width="265">
@@ -57,6 +61,8 @@ The value is in binary megabytes. For OS 1.13 only.
 ---
 
 ### Track name overlay 2.1
+
+Download: [track-name-overlay-2.1.elemod](elemod/track-name-overlay-2.1.elemod)
 
 When switching a track silently, [TRACK] + [T1-T6], an overlay with the name of the sample loaded on the track appears on the main screen. The stock firmware has this too, but the sample name is shown for 1 second and shows the first 12 characters of the name in 2 lines. This mod shows 15 characters in one line.
 
@@ -76,6 +82,8 @@ The name is also shown when pressing the active track again, which does not happ
 
 ### LOCKS counter 1.0
 
+Download: [locks-counter-1.0.elemod](elemod/locks-counter-1.0.elemod)
+
 Changes the position of the elements of the right part of the main screen (pan at the top, track number in the middle, volume under it) and displays the number of occupied slots in LOCKS of the current pattern (for example SLK:12/20).
 
 <img src="media/locks-counter-01.png" alt="LOCKS counter" width="265">
@@ -85,6 +93,8 @@ Pad samples are not counted. When used with 'Track name overlay' and when it is 
 ---
 
 ### LOCKS cleaner 1.0
+
+Download: [locks-cleaner-1.0.elemod](elemod/locks-cleaner-1.0.elemod)
 
 When the LOCKS folder is full, a prompt appears to delete the samples that are not used by any trig of the current pattern (Yes / Cancel), after confirmation the message 'Unused samples unloaded from LOCKS' is shown.
 
@@ -101,6 +111,8 @@ Pad samples are never affected. For OS 1.13 only.
 ---
 
 ### LOCKS duplicate fix 1.0
+
+Download: [locks-duplicate-fix-1.0.elemod](elemod/locks-duplicate-fix-1.0.elemod)
 
 If for some reason you need to assign a sample from a pad to a sample lock (for example, to create two-voice polyphony), note that the stock firmware has a small bug: when assigned from the +Drive, the sample is loaded a second time into the LOCKS folder, using up one of the 20 slots. (If you assign it from the LOCKS folder, it is not duplicated, but not everyone pays attention to that.) Now, even when you assign from the +Drive a sample that is already on a pad, it is not duplicated and does not use up an extra slot.
 
