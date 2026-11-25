@@ -1,0 +1,184 @@
+{
+ "elemod": 2,
+ "id": "project-name",
+ "version": "2.2",
+ "title": "Project name",
+ "description": "The name of the current project is shown at the top left of the main screen as a number and a name (for example, 01:STOCK). For a new, unsaved project only the name is shown, without a number. OS 1.13 only.",
+ "category": "Interface",
+ "author": "Yan Hugman",
+ "license": "MIT",
+ "target": {
+  "device": "model-samples",
+  "product": "Model:Samples",
+  "os": "1.13",
+  "syx_sha256": "e11859b68deb7e5e3fe86ab32581212093849c4be5d3950add011eac398a2ce8",
+  "section3_sha256": "a351392c62ec1c6c3324a807baf46934690d54edfc76029a4b4882541cad1ab2",
+  "section3_len": 1733184
+ },
+ "sections": {
+  ".run": {
+   "align": 4,
+   "len": 104,
+   "parts": [
+    [
+     "hex",
+     "4a39404f66e46752206e00084aa8011c66484879404f66e470001039404f66090c8000000062620c52802f00487940127fd260082f17487940127fd748780002487800334878001f487940c70c182f024eb940070a644fef0020"
+    ],
+    [
+     "stock",
+     "0x4001cfa8",
+     8
+    ],
+    [
+     "hex",
+     "4ef94001cfb0"
+    ]
+   ]
+  }
+ },
+ "symbols": {
+  "project_name_r0": [
+   ".run",
+   0
+  ]
+ },
+ "exports": [
+  "project_name_r0"
+ ],
+ "imports": [],
+ "weak": [],
+ "relocs": [],
+ "sites": [
+  {
+   "addr": "0x4001c9c2",
+   "len": 4,
+   "stock_sha256": "cabc132ea4e20c76351bd3896e54bcadafc440c03b43f0a1ce151c7e1a54b7db",
+   "new": "486c0017",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001c9ca",
+   "len": 4,
+   "stock_sha256": "f2eabeb9b63d7d4a1a778bcac2eddecb2264df7622ffbdcdff29945e311cecff",
+   "new": "48780018",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001ca18",
+   "len": 4,
+   "stock_sha256": "2c6616a4f7ff2e97fb265c52f3cc6f9c0c332a250462d463bee108e35aa101fc",
+   "new": "4878001a",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001caa0",
+   "len": 4,
+   "stock_sha256": "2c6616a4f7ff2e97fb265c52f3cc6f9c0c332a250462d463bee108e35aa101fc",
+   "new": "4878001a",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001cafa",
+   "len": 4,
+   "stock_sha256": "2c6616a4f7ff2e97fb265c52f3cc6f9c0c332a250462d463bee108e35aa101fc",
+   "new": "4878001a",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001cb16",
+   "len": 4,
+   "stock_sha256": "8153044e1b79c2702a3b947f4e5a912f949b95767e7a9e3dd30f04217039281c",
+   "new": "486c001a",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001cb24",
+   "len": 4,
+   "stock_sha256": "f2eabeb9b63d7d4a1a778bcac2eddecb2264df7622ffbdcdff29945e311cecff",
+   "new": "48780018",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001cbc8",
+   "len": 4,
+   "stock_sha256": "a637e7001b8202f3074c8f8a41093ec51cf35492a6b78eae38f0abc097f2fe75",
+   "new": "4878000e",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001cc0c",
+   "len": 4,
+   "stock_sha256": "0b72ade4926ba842fad90a13446e23963e96945ca5336198c3cfb85da1a45b4c",
+   "new": "48780003",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001cc5a",
+   "len": 4,
+   "stock_sha256": "a637e7001b8202f3074c8f8a41093ec51cf35492a6b78eae38f0abc097f2fe75",
+   "new": "4878000a",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001cc8c",
+   "len": 4,
+   "stock_sha256": "a637e7001b8202f3074c8f8a41093ec51cf35492a6b78eae38f0abc097f2fe75",
+   "new": "4878000a",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001cd96",
+   "len": 4,
+   "stock_sha256": "a637e7001b8202f3074c8f8a41093ec51cf35492a6b78eae38f0abc097f2fe75",
+   "new": "4878000e",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001ce06",
+   "len": 4,
+   "stock_sha256": "0b72ade4926ba842fad90a13446e23963e96945ca5336198c3cfb85da1a45b4c",
+   "new": "48780003",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001cfa8",
+   "len": 8,
+   "stock_sha256": "0583c6f0c690c8662602fe8687e0547991524b2047dcdc867b90f93c40d98f6d",
+   "new": "4ef9401448b24e71",
+   "kind": "code",
+   "relocs": [
+    [
+     2,
+     "abs32",
+     "sym:project_name_r0",
+     0
+    ]
+   ]
+  }
+ ],
+ "collections": {},
+ "contribute": [],
+ "copied": [],
+ "resources": {},
+ "requires": [
+  "core"
+ ],
+ "conflicts": [],
+ "build": {
+  "sources": {}
+ },
+ "signature": null
+}

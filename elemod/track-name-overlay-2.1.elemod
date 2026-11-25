@@ -1,0 +1,169 @@
+{
+ "elemod": 2,
+ "id": "track-name-overlay",
+ "version": "2.1",
+ "title": "Track name overlay",
+ "description": "When switching a track silently, [TRACK] + [T1-T6], an overlay with the name of the sample loaded on the track appears on the main screen. The stock firmware has this too, but the sample name is shown for 1 second and shows the first 12 characters of the name in 2 lines. This mod shows 15 characters in one line. More than 15 characters the mod splits into 2 lines with a hyphen at the break, up to 29 characters. More than 29 characters, the mod shows the first 28 with an ellipsis at the end. The name is also shown when pressing the active track again, which does not happen in the stock firmware. It stays visible while the [TRACK] button is held and disappears soon after [TRACK] is released. Compatible with the 'SLK counter' mod. For OS 1.13 only.",
+ "category": "Interface",
+ "author": "Yan Hugman",
+ "license": "MIT",
+ "target": {
+  "device": "model-samples",
+  "product": "Model:Samples",
+  "os": "1.13",
+  "syx_sha256": "e11859b68deb7e5e3fe86ab32581212093849c4be5d3950add011eac398a2ce8",
+  "section3_sha256": "a351392c62ec1c6c3324a807baf46934690d54edfc76029a4b4882541cad1ab2",
+  "section3_len": 1733184
+ },
+ "sections": {
+  ".run": {
+   "align": 4,
+   "len": 1036,
+   "parts": [
+    [
+     "stock",
+     "0x4001c8a6",
+     6
+    ],
+    [
+     "hex",
+     "103940d64e91028000000020670c4aab011c6706700a2740011c4ef94001c8ac0000206e00084aa8011c660000084ef94006fe4a4fefffdc48d73cf84fefff284bd72f2effe04eb9400cb5342f004eb94000f5f8588f2f004eb94000a034508f224020514878002e2f002068001c4e90508f47f940127fce4a80670000200c80000009c0620000162f004eb9400a1290588f20404a1067000004264841d372104a186700000c53816600fff66100023e41d5723f7000101b670000240c80000000616d0000120c800000007a6e00000804800000002010c053816600ffd8421049f94013d4707000102c000152802200d280d280707a90812b4000d47000102c002d528044800680000000782b4000d041d5780070001018670000107200123408005281d8816000ffec0c84000000786200001c26045383e28b448306830000004049d5700024407a0b600000a841d543ed00487800700010106700002072001234080052812c04dc81bcad00d06200000c280612c052886000ffdc702d12c0421143ed008c24487a007000101a670000107200123408005281da816000ffec0c85000000786200000e101812c06600fffa600000347800700010106700002072001234080052812c04dc81bcad00d46200000c280612c052886000ffdc700112c012c012c042117a11760549ed004845ed008c42a74878003f4878003f42a742a72f024eb94006fe4a4fef0018487800014878002d487800202f3c40dc18342f024eb940070e044fef001442a74878001d4878007f42a742a72f024eb94006fe4a4fef00182f0c2f3c7fffffff2f052f032f3c4013d45c2f024eb9400709fc4fef0018200a670000242f0a2f3c7fffffff48780004487800052f3c4013d45c2f024eb9400709fc4fef001845fa01487c0f487800017000102a00022f00102a00012f00102a00022f0010122f002f024eb94006fe4a4fef0018568a53866a00ffd24878ffff4878001d4878007f42a742a72f024eb94006fe4a4fef00184fef00d84cd73cf84fef00244e75200b0480421115800c8000009c10640000d6200b048001fcbdfc244041f940161af02e082012b0906600002a202a0004b0a800046600001e202a0008b0a8000866000012202a000cb0a8000c660000066000007c20122080202a000421400004202a000821400008202a000c2140000c42280010598f48572f0a4eb94007d4004fef00084a806f00004442a742a72f2f00084eb94007a0344fef000c20401218670000100c01002f6600fff420086000ffee2040224743e900107233101812c06700000a53816600fff44211588f20474a280010670000102007068000000010264070014e7570004e7500031d7c7f1d0003007c7f0000011c7e7f1c0001017e7f0100001b7f7f1b0000027f7f0200001a7f7f1a0000037f7f03"
+    ]
+   ]
+  },
+  ".bss": {
+   "align": 4,
+   "size": 68
+  }
+ },
+ "symbols": {
+  "track_overlay_hold_r0": [
+   ".run",
+   0
+  ],
+  "track_overlay_hold_r1": [
+   ".run",
+   40
+  ],
+  "track_overlay_hold_z0": [
+   ".bss",
+   0
+  ]
+ },
+ "exports": [
+  "track_overlay_hold_r0",
+  "track_overlay_hold_r1",
+  "track_overlay_hold_z0"
+ ],
+ "imports": [],
+ "weak": [],
+ "relocs": [
+  [
+   ".run",
+   784,
+   "abs32",
+   "sym:track_overlay_hold_z0",
+   0
+  ]
+ ],
+ "sites": [
+  {
+   "addr": "0x40014eb0",
+   "len": 2,
+   "stock_sha256": "b7edf87307b68f0945d39d300fb3e4d7f11002ed6777d7092f6475f39da804bc",
+   "new": "4e71",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x40014f30",
+   "len": 2,
+   "stock_sha256": "b7edf87307b68f0945d39d300fb3e4d7f11002ed6777d7092f6475f39da804bc",
+   "new": "4e71",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001c06e",
+   "len": 2,
+   "stock_sha256": "a3801c94a672d95f2ef8d87a512a67a7fc86fd77ab7263e5ce3ab2d31c1d8b8e",
+   "new": "4e71",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001c086",
+   "len": 2,
+   "stock_sha256": "f9c68083d925d4b38d0057ddaad189184a5d9e6a5d76e0123111789a82822b9f",
+   "new": "700a",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4001c8a6",
+   "len": 6,
+   "stock_sha256": "2450df1a07625bb3e13a6b0a366da1b2354a4180fd2b46cfd407e892453d38a6",
+   "new": "4ef940144980",
+   "kind": "code",
+   "relocs": [
+    [
+     2,
+     "abs32",
+     "sym:track_overlay_hold_r0",
+     0
+    ]
+   ]
+  },
+  {
+   "addr": "0x4001cfba",
+   "len": 6,
+   "stock_sha256": "371714162d3a157b291be4a6d1c1148aa3e72173c1f249df30a1027cd6219890",
+   "new": "4eb94015a590",
+   "kind": "code",
+   "relocs": [
+    [
+     2,
+     "abs32",
+     "sym:track_overlay_hold_r1",
+     0
+    ]
+   ]
+  },
+  {
+   "addr": "0x40025204",
+   "len": 2,
+   "stock_sha256": "dbf6743154c455ef7d4b58c4453bd920c8fc1ad6f50875cea9e8edd73254113f",
+   "new": "4e71",
+   "kind": "code",
+   "relocs": []
+  },
+  {
+   "addr": "0x4013d471",
+   "len": 1,
+   "stock_sha256": "ca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+   "new": "02",
+   "kind": "data",
+   "relocs": []
+  },
+  {
+   "addr": "0x4013d77e",
+   "len": 14,
+   "stock_sha256": "e7ecebbc590bc88b3761fa6cd03d749f87463dabb67021a5c6768c25ec68b3f2",
+   "new": "8000000000000000000000000000",
+   "kind": "data",
+   "relocs": []
+  }
+ ],
+ "collections": {},
+ "contribute": [],
+ "copied": [],
+ "resources": {},
+ "requires": [
+  "core"
+ ],
+ "conflicts": [],
+ "build": {
+  "sources": {}
+ },
+ "signature": null
+}
