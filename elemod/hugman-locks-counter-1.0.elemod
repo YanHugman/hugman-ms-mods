@@ -1,0 +1,170 @@
+{
+ "elemod": 2,
+ "id": "locks-counter",
+ "version": "1.0",
+ "title": "LOCKS Counter",
+ "description": "Changes the position of the elements of the right part of the main screen (pan at the top, track number in the middle, volume under it) and displays the number of occupied slots in LOCKS of the current pattern (for example SLK:12/20). Pad samples are not counted. When used with 'Track name overlay' and when it is activated, the right part of the screen keeps the standard layout. It already contains its own layout of the right part, so this mod should not be combined with other mods that change the right part of the main screen. OS 1.13 only.",
+ "category": "Interface",
+ "author": "Yan Hugman",
+ "license": "MIT",
+ "target": {
+  "device": "model-samples",
+  "product": "Model:Samples",
+  "os": "1.13",
+  "syx_sha256": "e11859b68deb7e5e3fe86ab32581212093849c4be5d3950add011eac398a2ce8",
+  "section3_sha256": "a351392c62ec1c6c3324a807baf46934690d54edfc76029a4b4882541cad1ab2",
+  "section3_len": 1733184
+ },
+ "sections": {
+  ".run": {
+   "align": 4,
+   "len": 228,
+   "parts": [
+    [
+     "hex",
+     "226e00084aa9011c66064878001a6004"
+    ],
+    [
+     "stock",
+     "0x4001ce86",
+     8
+    ],
+    [
+     "hex",
+     "4ef94001ce8e226e00084aa9011c6606487800386004"
+    ],
+    [
+     "stock",
+     "0x4001cf06",
+     8
+    ],
+    [
+     "hex",
+     "4ef94001cf0e226e00084aa9011c6606487800136004"
+    ],
+    [
+     "stock",
+     "0x4001cf96",
+     8
+    ],
+    [
+     "hex",
+     "4ef94001cf9e0000534c4b3a253032642f323000"
+    ],
+    [
+     "stock",
+     "0x4001cfc0",
+     6
+    ],
+    [
+     "hex",
+     "2f00206e00084aa8011c66624eb9400cb5340680000000302f004eb940013920588f2200e188ed89d081068040147b94204043e80140428170ffb0906702528141e80010b3c866f02f01487940144a2848780004487800034878007b487940c70c182f024eb940070a644fef001c201f4ef94001cfc6"
+    ]
+   ]
+  }
+ },
+ "symbols": {
+  "locks_counter_r0": [
+   ".run",
+   0
+  ],
+  "locks_counter_r1": [
+   ".run",
+   92
+  ],
+  "locks_counter_r2": [
+   ".run",
+   104
+  ]
+ },
+ "exports": [
+  "locks_counter_r0",
+  "locks_counter_r1",
+  "locks_counter_r2"
+ ],
+ "imports": [],
+ "weak": [],
+ "relocs": [
+  [
+   ".run",
+   186,
+   "abs32",
+   "sym:locks_counter_r1",
+   0
+  ]
+ ],
+ "sites": [
+  {
+   "addr": "0x4001ce86",
+   "len": 8,
+   "stock_sha256": "d910cfe8108d3d6f749aaefc28d55b46e5e430ec7966558bd1a6f1d2ee48370c",
+   "new": "4ef94014491c4e71",
+   "kind": "code",
+   "relocs": [
+    [
+     2,
+     "abs32",
+     "sym:locks_counter_r0",
+     0
+    ]
+   ]
+  },
+  {
+   "addr": "0x4001cf06",
+   "len": 8,
+   "stock_sha256": "f579874f0cdec8c443dca9ff04239d8000590e14558324f1a31caaa21fa6aa3f",
+   "new": "4ef94014493a4e71",
+   "kind": "code",
+   "relocs": [
+    [
+     2,
+     "abs32",
+     "sym:locks_counter_r0",
+     30
+    ]
+   ]
+  },
+  {
+   "addr": "0x4001cf96",
+   "len": 8,
+   "stock_sha256": "d46ed8768ad01a02315e37bcbefb9aeb355d19a926889f026788253106fc3fd4",
+   "new": "4ef9401449584e71",
+   "kind": "code",
+   "relocs": [
+    [
+     2,
+     "abs32",
+     "sym:locks_counter_r0",
+     60
+    ]
+   ]
+  },
+  {
+   "addr": "0x4001cfc0",
+   "len": 6,
+   "stock_sha256": "5fdd3d868d90fd534292496dd0d6c64f327e218b0f49820439b039c42e791c5a",
+   "new": "4ef940190400",
+   "kind": "code",
+   "relocs": [
+    [
+     2,
+     "abs32",
+     "sym:locks_counter_r2",
+     0
+    ]
+   ]
+  }
+ ],
+ "collections": {},
+ "contribute": [],
+ "copied": [],
+ "resources": {},
+ "requires": [
+  "core"
+ ],
+ "conflicts": [],
+ "build": {
+  "sources": {}
+ },
+ "signature": null
+}

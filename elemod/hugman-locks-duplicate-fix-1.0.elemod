@@ -1,0 +1,80 @@
+{
+ "elemod": 2,
+ "id": "locks-duplicate-fix",
+ "version": "1.0",
+ "title": "LOCKS duplicate fix",
+ "description": "If for some reason you need to assign a sample from a pad to a sample lock (for example, to create two-voice polyphony), note that the stock firmware has a small bug: when assigned from the +Drive, the sample is loaded a second time into the LOCKS folder, using up one of the 20 slots. (If you assign it from the LOCKS folder, it is not duplicated, but not everyone pays attention to that.) Now, even when you assign from the +Drive a sample that is already on a pad, it is not duplicated and does not use up an extra slot.",
+ "category": "Tweaks",
+ "author": "Yan Hugman",
+ "license": "MIT",
+ "target": {
+  "device": "model-samples",
+  "product": "Model:Samples",
+  "os": "1.13",
+  "syx_sha256": "e11859b68deb7e5e3fe86ab32581212093849c4be5d3950add011eac398a2ce8",
+  "section3_sha256": "a351392c62ec1c6c3324a807baf46934690d54edfc76029a4b4882541cad1ab2",
+  "section3_len": 1733184
+ },
+ "sections": {
+  ".run": {
+   "align": 4,
+   "len": 126,
+   "parts": [
+    [
+     "hex",
+     "2f0220040680000000302f004eb940013920588f2200d281d280d28152812001e9880680401457842240204374062011b0906600002620290004b0a800046600001a20290008b0a800086600000e2029000cb0a8000c6700001c43e90010528153826600ffca241f"
+    ],
+    [
+     "stock",
+     "0x400a4f10",
+     6
+    ],
+    [
+     "hex",
+     "4ef9400a4f162641241f4ef9400a4d9e"
+    ]
+   ]
+  }
+ },
+ "symbols": {
+  "locks_pad_reuse_r0": [
+   ".run",
+   0
+  ]
+ },
+ "exports": [
+  "locks_pad_reuse_r0"
+ ],
+ "imports": [],
+ "weak": [],
+ "relocs": [],
+ "sites": [
+  {
+   "addr": "0x400a4f10",
+   "len": 6,
+   "stock_sha256": "0041bd7f4817a55f12e851f65e8fe02fdab4bbc45762416fab54c948d80f539c",
+   "new": "4ef9401449a8",
+   "kind": "code",
+   "relocs": [
+    [
+     2,
+     "abs32",
+     "sym:locks_pad_reuse_r0",
+     0
+    ]
+   ]
+  }
+ ],
+ "collections": {},
+ "contribute": [],
+ "copied": [],
+ "resources": {},
+ "requires": [
+  "core"
+ ],
+ "conflicts": [],
+ "build": {
+  "sources": {}
+ },
+ "signature": null
+}
