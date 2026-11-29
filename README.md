@@ -1,6 +1,6 @@
 # Elektron Model:Samples mods
 
-Unofficial mods for Elektron Model:Samples OS 1.13.
+Unofficial mods for Elektron Model:Samples. For OS 1.13 only.
 
 These started as small fixes for my own unit. Sharing them in case they're useful to anyone else.
 
@@ -40,8 +40,6 @@ For a new, unsaved project only the name is shown, without a number.
 
 <img src="media/project-name-02.png" alt="Project name" width="265">
 
-OS 1.13 only.
-
 Download: [hugman-project-name-2.2.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-project-name-2.2.elemod)
 
 ---
@@ -60,7 +58,7 @@ More than 29 characters, the mod shows the first 28 with an ellipsis at the end.
 
 <img src="media/track-name-overlay-03.png" alt="Track name overlay" width="265">
 
-The name is also shown when pressing the active track again, which does not happen in the stock firmware. It stays visible while the [TRACK] button is held and disappears soon after [TRACK] is released. Compatible with the 'LOCKS counter' mod. For OS 1.13 only.
+The name is also shown when pressing the active track again, which does not happen in the stock firmware. It stays visible while the [TRACK] button is held and disappears soon after [TRACK] is released. Compatible with the 'LOCKS counter' mod.
 
 Download: [hugman-track-name-overlay-2.1.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-track-name-overlay-2.1.elemod)
 
@@ -72,7 +70,7 @@ Shows the free space of the +Drive (for example +D:957MB) in a strip under the h
 
 <img src="media/%2Bdrive_fsc-01.png" alt="+Drive FSI (free space indicator)" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/%2Bdrive_fsc-02.png" alt="+Drive FSI (free space indicator)" width="265">
 
-The value is in binary megabytes. For OS 1.13 only.
+The value is in binary megabytes.
 
 Download: [hugman-drive-fsi-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-drive-fsi-1.0.elemod)
 
@@ -94,13 +92,13 @@ Changes the position of the elements of the right part of the main screen (pan a
 
 <img src="media/locks-counter-01.png" alt="LOCKS counter" width="265">
 
-Pad samples are not counted. When used with 'Track name overlay' and when it is activated, the right part of the screen keeps the standard layout. It already contains its own layout of the right part, so this mod should not be combined with other mods that change the right part of the main screen. OS 1.13 only.
+Pad samples are not counted. When used with 'Track name overlay' and when it is activated, the right part of the screen keeps the standard layout. It already contains its own layout of the right part, so this mod should not be combined with other mods that change the right part of the main screen.
 
 Download: [hugman-locks-counter-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-locks-counter-1.0.elemod)
 
 ---
 
-### LOCKS cleaner 1.0
+## LOCKS cleaner 1.0
 
 When the LOCKS folder is full, a prompt appears to delete the samples that are not used by any trig of the current pattern (Yes / Cancel), after confirmation the message 'Unused samples unloaded from LOCKS' is shown.
 
@@ -110,7 +108,7 @@ When trying to add a new lock trig, and if all samples are used, the message 'Ca
 
 <img src="media/locks-cleaner-03.png" alt="LOCKS cleaner" width="265">
 
-Pad samples are never affected. For OS 1.13 only.
+Pad samples are never affected.
 
 Download: [hugman-locks-cleaner-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-locks-cleaner-1.0.elemod)
 
@@ -138,7 +136,6 @@ Go to CONFIG > Song.
 There are 64 rows, one pattern per row.
 
 <img src="media/song-chain-02.png" alt="Song Chain" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/song-chain-06.png" alt="Song Chain" width="265">
-
 
 - Turn LEVEL/DATA to move between rows.
 - Push LEVEL/DATA to edit the bank, turn to change it.
