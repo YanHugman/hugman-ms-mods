@@ -36,11 +36,9 @@ All mods were tested on my own Model:Samples running OS 1.13.
 
 The name of the current project is shown at the top left of the main screen as a number and a name (for example, 01:STOCK).
 
-<img src="media/project-name-01.png" alt="Project name" width="200">
+<img src="media/project-name-01.png" alt="Project name" width="200"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/project-name-02.png" alt="Project name" width="200">
 
 For a new, unsaved project only the name is shown, without a number.
-
-<img src="media/project-name-02.png" alt="Project name" width="200">
 
 Download: [hugman-project-name-2.2.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-project-name-2.2.elemod)
 
