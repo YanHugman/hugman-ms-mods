@@ -19,7 +19,7 @@ These mods are unofficial and not affiliated with or endorsed by Elektron. Insta
 
 ## Installation
 
-1. Download the `.elemod` files you want from the [elemod](elemod) folder.
+1. Download the `.elemod` files you want using the Download link under each mod, or all at once from the [Releases](https://github.com/YanHugman/hugman-ms-mods/releases/latest) page
 2. Open [Elekloader](https://elekloader.github.io/shop/) and pick **Model:Samples** as your device.
 3. Add your stock OS 1.13 file.
 4. Press **+ Add your own .elemod** and add the downloaded files. The required `core` mod is added automatically.
@@ -118,7 +118,7 @@ Download: [hugman-locks-cleaner-1.0.elemod](https://github.com/YanHugman/hugman-
 
 ## Song Chain 1.0
 
-### Pattern chains you can finally keep!
+###Pattern chains you can finally keep!
 
 A song mode for Model:Samples OS 1.13. Put up to 64 patterns in a row, play
 them as a chain, and keep them with your project.
