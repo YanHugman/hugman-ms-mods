@@ -42,21 +42,7 @@ For a new, unsaved project only the name is shown, without a number.
 
 OS 1.13 only.
 
-Download: [project-name-2.2.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/project-name-2.2.elemod)
-
----
-
-### +Drive FSI (free space indicator) 1.0
-
-Shows the free space of the +Drive (for example +D:957MB) in a strip under the header in view of the sample browser.
-
-<img src="media/%2Bdrive_fsc-01.png" alt="+Drive FSI (free space indicator)" width="265">
-
-<img src="media/%2Bdrive_fsc-02.png" alt="+Drive FSI (free space indicator)" width="265">
-
-The value is in binary megabytes. For OS 1.13 only.
-
-Download: [drive-fsi-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/drive-fsi-1.0.elemod)
+Download: [hugman-project-name-2.2.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-project-name-2.2.elemod)
 
 ---
 
@@ -76,7 +62,29 @@ More than 29 characters, the mod shows the first 28 with an ellipsis at the end.
 
 The name is also shown when pressing the active track again, which does not happen in the stock firmware. It stays visible while the [TRACK] button is held and disappears soon after [TRACK] is released. Compatible with the 'LOCKS counter' mod. For OS 1.13 only.
 
-Download: [track-name-overlay-2.1.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/track-name-overlay-2.1.elemod)
+Download: [hugman-track-name-overlay-2.1.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-track-name-overlay-2.1.elemod)
+
+---
+
+### +Drive FSI (free space indicator) 1.0
+
+Shows the free space of the +Drive (for example +D:957MB) in a strip under the header in view of the sample browser.
+
+<img src="media/%2Bdrive_fsc-01.png" alt="+Drive FSI (free space indicator)" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/%2Bdrive_fsc-02.png" alt="+Drive FSI (free space indicator)" width="265">
+
+The value is in binary megabytes. For OS 1.13 only.
+
+Download: [hugman-drive-fsi-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-drive-fsi-1.0.elemod)
+
+---
+
+### LOCKS duplicate fix 1.0
+
+If for some reason you need to assign a sample from a pad to a sample lock (for example, to create two-voice polyphony), note that the stock firmware has a small bug: when assigned from the +Drive, the sample is loaded a second time into the LOCKS folder, using up one of the 20 slots. (If you assign it from the LOCKS folder, it is not duplicated, but not everyone pays attention to that.) Now, even when you assign from the +Drive a sample that is already on a pad, it is not duplicated and does not use up an extra slot.
+
+<img src="media/locks-duplicate-fix-01.png" alt="LOCKS duplicate fix" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/locks-duplicate-fix-02.png" alt="LOCKS duplicate fix" width="265">
+
+Download: [hugman-locks-duplicate-fix-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-locks-duplicate-fix-1.0.elemod)
 
 ---
 
@@ -88,7 +96,7 @@ Changes the position of the elements of the right part of the main screen (pan a
 
 Pad samples are not counted. When used with 'Track name overlay' and when it is activated, the right part of the screen keeps the standard layout. It already contains its own layout of the right part, so this mod should not be combined with other mods that change the right part of the main screen. OS 1.13 only.
 
-Download: [locks-counter-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/locks-counter-1.0.elemod)
+Download: [hugman-locks-counter-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-locks-counter-1.0.elemod)
 
 ---
 
@@ -96,9 +104,7 @@ Download: [locks-counter-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods
 
 When the LOCKS folder is full, a prompt appears to delete the samples that are not used by any trig of the current pattern (Yes / Cancel), after confirmation the message 'Unused samples unloaded from LOCKS' is shown.
 
-<img src="media/locks-cleaner-01.png" alt="LOCKS cleaner" width="265">
-
-<img src="media/locks-cleaner-02.png" alt="LOCKS cleaner" width="265">
+<img src="media/locks-cleaner-01.png" alt="LOCKS cleaner" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/locks-cleaner-02.png" alt="LOCKS cleaner" width="265">
 
 When trying to add a new lock trig, and if all samples are used, the message 'Can't add sample: LOCKS folder full, all samples in use' is shown.
 
@@ -106,15 +112,86 @@ When trying to add a new lock trig, and if all samples are used, the message 'Ca
 
 Pad samples are never affected. For OS 1.13 only.
 
-Download: [locks-cleaner-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/locks-cleaner-1.0.elemod)
+Download: [hugman-locks-cleaner-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-locks-cleaner-1.0.elemod)
 
 ---
 
-### LOCKS duplicate fix 1.0
+### Song Chain 1.0
 
-If for some reason you need to assign a sample from a pad to a sample lock (for example, to create two-voice polyphony), note that the stock firmware has a small bug: when assigned from the +Drive, the sample is loaded a second time into the LOCKS folder, using up one of the 20 slots. (If you assign it from the LOCKS folder, it is not duplicated, but not everyone pays attention to that.) Now, even when you assign from the +Drive a sample that is already on a pad, it is not duplicated and does not use up an extra slot.
+**Pattern chains you can finally keep!**
 
-Download: [locks-duplicate-fix-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/locks-duplicate-fix-1.0.elemod)
+A song mode for Model:Samples OS 1.13. Put up to 64 patterns in a row, play
+them as a chain, and keep them with your project.
+
+#### Install
+
+In elekloader, click "+ Add your own .elemod" and add both files:
+`hugman-song-chain-1.0.elemod` and `modkit-0.5.elemod` (modkit by drumkilla, needed for
+saving). Tick the mod and build the firmware.
+
+#### Make a song
+
+Go to CONFIG > Song.
+
+<img src="media/song-chain-01.png" alt="Song Chain" width="265">
+
+There are 64 rows, one pattern per row.
+
+<img src="media/song-chain-02.png" alt="Song Chain" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/song-chain-06.png" alt="Song Chain" width="265">
+
+
+- Turn LEVEL/DATA to move between rows.
+- Push LEVEL/DATA to edit the bank, turn to change it.
+- Push again to edit the pattern number, turn to change it.
+
+<img src="media/song-chain-03.png" alt="Song Chain" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/song-chain-04.png" alt="Song Chain" width="265">
+
+- Push again to finish the row.
+
+<img src="media/song-chain-05.png" alt="Song Chain" width="265">
+
+- [FUNC] + [BACK] deletes the row where the cursor is.
+- [FUNC] + [REC] inserts an empty row where the cursor is. It does nothing
+  when the last row is in use.
+
+<img src="media/song-chain-07.png" alt="Song Chain" width="265">
+
+- Empty rows are skipped when the song plays.
+
+#### Play the song
+
+On the main screen, hold [TRACK] and push LEVEL/DATA. The song starts after
+the current pattern ends, like a normal chain.
+
+Select any pattern to leave the song. Press [TRACK] + LEVEL/DATA again to
+start the song from the first row. If you change the song while it plays,
+start it again to hear the changes.
+
+#### Save a chain into the song
+
+Make a chain the usual way, then hold LEVEL/DATA on the main screen.
+"Chain saved to song" appears: the chain is saved to the song, overwriting the previous one. After that, you can edit it by hand in the Song menu.
+
+<img src="media/song-chain-08.png" alt="Song Chain" width="265">
+
+If only one
+pattern is playing, nothing happens.
+
+#### Saving
+
+Save the project and the song is saved with it. It also stays with the
+project when you back it up to your computer and load it back with Transfer.
+A new project starts with an empty song.
+
+#### Works with
+
+Works with all other mods in this repository.
+
+#### License
+
+modkit-0.5.elemod is by drumkilla, included unchanged under the MIT license (see [LICENSE-modkit.txt](LICENSE-modkit.txt)).
+
+Download: [hugman-song-chain-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-song-chain-1.0.elemod), [modkit-0.5.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/modkit-0.5.elemod)
 
 ## Recovery
 
@@ -143,5 +220,7 @@ If you find these mods useful, you can support me via [PayPal](https://paypal.me
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+modkit-0.5.elemod is by drumkilla, included unchanged under the MIT license (see [LICENSE-modkit.txt](LICENSE-modkit.txt)).
 
 Elektron and Model:Samples are trademarks of Elektron Music Machines MAV AB.
