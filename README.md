@@ -6,7 +6,7 @@ These started as small fixes for my own unit. Sharing them in case they're usefu
 
 Including **Song Chain**: pattern chains you can finally keep!
 
-<img src="media/cover.png" alt="Elektron Model:Samples mods by Yan Hugman" width="540">
+<img src="media/cover.png" alt="Elektron Model:Samples mods by Yan Hugman" width="500">
 
 ## Warning
 
