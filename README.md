@@ -4,6 +4,8 @@ Unofficial mods for Elektron Model:Samples. For OS 1.13 only.
 
 These started as small fixes for my own unit. Sharing them in case they're useful to anyone else.
 
+Including **Song Chain**: pattern chains you can finally keep!
+
 <img src="media/cover.png" alt="Elektron Model:Samples mods by Yan Hugman" width="50%">
 
 ## Warning
