@@ -6,7 +6,7 @@ These started as small fixes for my own unit. Sharing them in case they're usefu
 
 Including **Song Chain**: pattern chains you can finally keep!
 
-<img src="media/cover.png" alt="Elektron Model:Samples mods by Yan Hugman" width="50%">
+<img src="media/cover.png" alt="Elektron Model:Samples mods by Yan Hugman" width="300">
 
 ## Warning
 
@@ -48,15 +48,15 @@ Download: [hugman-project-name-2.2.elemod](https://github.com/YanHugman/hugman-m
 
 When switching a track silently, [TRACK] + [T1-T6], an overlay with the name of the sample loaded on the track appears on the main screen. The stock firmware has this too, but the sample name is shown for 1 second and shows the first 12 characters of the name in 2 lines. This mod shows 15 characters in one line.
 
-<img src="media/track-name-overlay-01.png" alt="Track name overlay" width="265">
+<img src="media/track-name-overlay-01.png" alt="Track name overlay" width="200">
 
 More than 15 characters the mod splits into 2 lines with a hyphen at the break, up to 29 characters.
 
-<img src="media/track-name-overlay-02.png" alt="Track name overlay" width="265">
+<img src="media/track-name-overlay-02.png" alt="Track name overlay" width="200">
 
 More than 29 characters, the mod shows the first 28 with an ellipsis at the end.
 
-<img src="media/track-name-overlay-03.png" alt="Track name overlay" width="265">
+<img src="media/track-name-overlay-03.png" alt="Track name overlay" width="200">
 
 The name is also shown when pressing the active track again, which does not happen in the stock firmware. It stays visible while the [TRACK] button is held and disappears soon after [TRACK] is released. Compatible with the 'LOCKS counter' mod.
 
@@ -68,7 +68,7 @@ Download: [hugman-track-name-overlay-2.1.elemod](https://github.com/YanHugman/hu
 
 Shows the free space of the +Drive (for example +D:957MB) in a strip under the header in view of the sample browser.
 
-<img src="media/%2Bdrive_fsc-01.png" alt="+Drive FSI (free space indicator)" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/%2Bdrive_fsc-02.png" alt="+Drive FSI (free space indicator)" width="265">
+<img src="media/%2Bdrive_fsc-01.png" alt="+Drive FSI (free space indicator)" width="200"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/%2Bdrive_fsc-02.png" alt="+Drive FSI (free space indicator)" width="200">
 
 The value is in binary megabytes.
 
@@ -80,7 +80,7 @@ Download: [hugman-drive-fsi-1.0.elemod](https://github.com/YanHugman/hugman-ms-m
 
 If for some reason you need to assign a sample from a pad to a sample lock (for example, to create two-voice polyphony), note that the stock firmware has a small bug: when assigned from the +Drive, the sample is loaded a second time into the LOCKS folder, using up one of the 20 slots. (If you assign it from the LOCKS folder, it is not duplicated, but not everyone pays attention to that.) Now, even when you assign from the +Drive a sample that is already on a pad, it is not duplicated and does not use up an extra slot.
 
-<img src="media/locks-duplicate-fix-01.png" alt="LOCKS duplicate fix" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/locks-duplicate-fix-02.png" alt="LOCKS duplicate fix" width="265">
+<img src="media/locks-duplicate-fix-01.png" alt="LOCKS duplicate fix" width="200"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/locks-duplicate-fix-02.png" alt="LOCKS duplicate fix" width="200">
 
 Download: [hugman-locks-duplicate-fix-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-locks-duplicate-fix-1.0.elemod)
 
@@ -90,7 +90,7 @@ Download: [hugman-locks-duplicate-fix-1.0.elemod](https://github.com/YanHugman/h
 
 Changes the position of the elements of the right part of the main screen (pan at the top, track number in the middle, volume under it) and displays the number of occupied slots in LOCKS of the current pattern (for example SLK:12/20).
 
-<img src="media/locks-counter-01.png" alt="LOCKS counter" width="265">
+<img src="media/locks-counter-01.png" alt="LOCKS counter" width="200">
 
 Pad samples are not counted. When used with 'Track name overlay' and when it is activated, the right part of the screen keeps the standard layout. It already contains its own layout of the right part, so this mod should not be combined with other mods that change the right part of the main screen.
 
@@ -102,11 +102,11 @@ Download: [hugman-locks-counter-1.0.elemod](https://github.com/YanHugman/hugman-
 
 When the LOCKS folder is full, a prompt appears to delete the samples that are not used by any trig of the current pattern (Yes / Cancel), after confirmation the message 'Unused samples unloaded from LOCKS' is shown.
 
-<img src="media/locks-cleaner-01.png" alt="LOCKS cleaner" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/locks-cleaner-02.png" alt="LOCKS cleaner" width="265">
+<img src="media/locks-cleaner-01.png" alt="LOCKS cleaner" width="200"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/locks-cleaner-02.png" alt="LOCKS cleaner" width="200">
 
 When trying to add a new lock trig, and if all samples are used, the message 'Can't add sample: LOCKS folder full, all samples in use' is shown.
 
-<img src="media/locks-cleaner-03.png" alt="LOCKS cleaner" width="265">
+<img src="media/locks-cleaner-03.png" alt="LOCKS cleaner" width="200">
 
 Pad samples are never affected.
 
@@ -131,27 +131,27 @@ saving). Tick the mod and build the firmware.
 
 Go to CONFIG > Song.
 
-<img src="media/song-chain-01.png" alt="Song Chain" width="265">
+<img src="media/song-chain-01.png" alt="Song Chain" width="200">
 
 There are 64 rows, one pattern per row.
 
-<img src="media/song-chain-02.png" alt="Song Chain" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/song-chain-06.png" alt="Song Chain" width="265">
+<img src="media/song-chain-02.png" alt="Song Chain" width="200"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/song-chain-06.png" alt="Song Chain" width="200">
 
 - Turn LEVEL/DATA to move between rows.
 - Push LEVEL/DATA to edit the bank, turn to change it.
 - Push again to edit the pattern number, turn to change it.
 
-<img src="media/song-chain-03.png" alt="Song Chain" width="265"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/song-chain-04.png" alt="Song Chain" width="265">
+<img src="media/song-chain-03.png" alt="Song Chain" width="200"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="media/song-chain-04.png" alt="Song Chain" width="200">
 
 - Push again to finish the row.
 
-<img src="media/song-chain-05.png" alt="Song Chain" width="265">
+<img src="media/song-chain-05.png" alt="Song Chain" width="200">
 
 - [FUNC] + [BACK] deletes the row where the cursor is.
 - [FUNC] + [REC] inserts an empty row where the cursor is. It does nothing
   when the last row is in use.
 
-<img src="media/song-chain-07.png" alt="Song Chain" width="265">
+<img src="media/song-chain-07.png" alt="Song Chain" width="200">
 
 - Empty rows are skipped when the song plays.
 
@@ -169,7 +169,7 @@ start it again to hear the changes.
 Make a chain the usual way, then hold LEVEL/DATA on the main screen.
 "Chain saved to song" appears: the chain is saved to the song, overwriting the previous one. After that, you can edit it by hand in the Song menu.
 
-<img src="media/song-chain-08.png" alt="Song Chain" width="265">
+<img src="media/song-chain-08.png" alt="Song Chain" width="200">
 
 If only one
 pattern is playing, nothing happens.
