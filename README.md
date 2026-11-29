@@ -4,7 +4,7 @@ Unofficial mods for Elektron Model:Samples OS 1.13.
 
 These started as small fixes for my own unit. Sharing them in case they're useful to anyone else.
 
-<img src="media/cover.png" alt="Elektron Model:Samples mods by Yan Hugman" width="100%">
+<img src="media/cover.png" alt="Elektron Model:Samples mods by Yan Hugman" width="50%">
 
 ## Warning
 
@@ -42,7 +42,7 @@ For a new, unsaved project only the name is shown, without a number.
 
 OS 1.13 only.
 
-Download: [project-name-2.2.elemod](https://github.com/YanHugman/elektron-ms-mods/releases/latest/download/project-name-2.2.elemod)
+Download: [project-name-2.2.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/project-name-2.2.elemod)
 
 ---
 
@@ -56,7 +56,7 @@ Shows the free space of the +Drive (for example +D:957MB) in a strip under the h
 
 The value is in binary megabytes. For OS 1.13 only.
 
-Download: [drive-fsi-1.0.elemod](https://github.com/YanHugman/elektron-ms-mods/releases/latest/download/drive-fsi-1.0.elemod)
+Download: [drive-fsi-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/drive-fsi-1.0.elemod)
 
 ---
 
@@ -76,7 +76,7 @@ More than 29 characters, the mod shows the first 28 with an ellipsis at the end.
 
 The name is also shown when pressing the active track again, which does not happen in the stock firmware. It stays visible while the [TRACK] button is held and disappears soon after [TRACK] is released. Compatible with the 'LOCKS counter' mod. For OS 1.13 only.
 
-Download: [track-name-overlay-2.1.elemod](https://github.com/YanHugman/elektron-ms-mods/releases/latest/download/track-name-overlay-2.1.elemod)
+Download: [track-name-overlay-2.1.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/track-name-overlay-2.1.elemod)
 
 ---
 
@@ -88,7 +88,7 @@ Changes the position of the elements of the right part of the main screen (pan a
 
 Pad samples are not counted. When used with 'Track name overlay' and when it is activated, the right part of the screen keeps the standard layout. It already contains its own layout of the right part, so this mod should not be combined with other mods that change the right part of the main screen. OS 1.13 only.
 
-Download: [locks-counter-1.0.elemod](https://github.com/YanHugman/elektron-ms-mods/releases/latest/download/locks-counter-1.0.elemod)
+Download: [locks-counter-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/locks-counter-1.0.elemod)
 
 ---
 
@@ -106,7 +106,7 @@ When trying to add a new lock trig, and if all samples are used, the message 'Ca
 
 Pad samples are never affected. For OS 1.13 only.
 
-Download: [locks-cleaner-1.0.elemod](https://github.com/YanHugman/elektron-ms-mods/releases/latest/download/locks-cleaner-1.0.elemod)
+Download: [locks-cleaner-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/locks-cleaner-1.0.elemod)
 
 ---
 
@@ -114,7 +114,7 @@ Download: [locks-cleaner-1.0.elemod](https://github.com/YanHugman/elektron-ms-mo
 
 If for some reason you need to assign a sample from a pad to a sample lock (for example, to create two-voice polyphony), note that the stock firmware has a small bug: when assigned from the +Drive, the sample is loaded a second time into the LOCKS folder, using up one of the 20 slots. (If you assign it from the LOCKS folder, it is not duplicated, but not everyone pays attention to that.) Now, even when you assign from the +Drive a sample that is already on a pad, it is not duplicated and does not use up an extra slot.
 
-Download: [locks-duplicate-fix-1.0.elemod](https://github.com/YanHugman/elektron-ms-mods/releases/latest/download/locks-duplicate-fix-1.0.elemod)
+Download: [locks-duplicate-fix-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/locks-duplicate-fix-1.0.elemod)
 
 ## Recovery
 
@@ -129,6 +129,10 @@ If the custom OS does not start:
 ## Feedback
 
 Found a bug or have an idea? Open an issue in the [Issues](../../issues) tab.
+
+## Support
+
+If you find these mods useful, you can support me via [PayPal](https://paypal.me/jansbak).
 
 ## Credits
 
