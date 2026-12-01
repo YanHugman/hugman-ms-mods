@@ -116,7 +116,7 @@ Download: [hugman-locks-cleaner-1.0.elemod](https://github.com/YanHugman/hugman-
 
 ## Song Chain 1.0
 
-### Pattern chains you can finally keep!
+### **A pattern chain you can finally edit and keep!** (only one for now)
 
 A song mode for Model:Samples OS 1.13. Put up to 64 patterns in a row, play
 them as a chain, and keep them with your project.
