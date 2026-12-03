@@ -188,7 +188,7 @@ Works with all other mods in this repository.
 
 modkit-0.5.elemod is by drumkilla, included unchanged under the MIT license (see [LICENSE-modkit.txt](LICENSE-modkit.txt)).
 
-Download: [hugman-song-chain-1.0.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-song-chain-1.1.elemod), [modkit-0.5.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/modkit-0.5.elemod)
+Download: [hugman-song-chain-1.1.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-song-chain-1.1.elemod), [modkit-0.5.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/modkit-0.5.elemod)
 
 ## Recovery
 
