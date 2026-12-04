@@ -3,7 +3,7 @@
  "id": "song-chain",
  "version": "1.2",
  "title": "Song Chain",
- "description": "Song Chain: one per project, up to 64 patterns in a row. Open CONFIG > Song: push LEVEL/DATA on a row to set the bank, push again to set the pattern number, push again to leave. Turn LEVEL/DATA to move between rows, or to change the value while editing. [FUNC] + [BACK] deletes the row where the cursor is; [FUNC] + [REC] inserts an empty row there (not when the last row is taken). On the main screen, [TRACK] + push LEVEL/DATA plays the Song Chain; selecting a pattern leaves it. Hold LEVEL/DATA on the main screen to save a chain made by hand into the Song Chain, overwriting the previous one. The Song Chain is saved with the project and is empty in a new project. Needs modkit: in elekloader, add modkit-0.5.elemod together with this file.",
+ "description": "Song Chain lets you save and edit a pattern chain: up to 64 patterns, one per project for now, kept with the project. It saves both chains made the usual way and chains built row by row in CONFIG > Song. A new save replaces the old one. Needs modkit: add modkit-0.5.elemod together with this file.",
  "category": "Sequencer",
  "author": "Yan Hugman",
  "license": "MIT",
