@@ -4,7 +4,7 @@ Unofficial mods for Elektron Model:Samples. For OS 1.13 only.
 
 These started as small fixes for my own unit. Sharing them in case they're useful to anyone else.
 
-Including **Song Chain**: pattern chain you can finally edit and keep!
+Including **Song Chain**: a pattern chain you can finally edit and keep!
 
 <img src="media/cover.png" alt="Elektron Model:Samples mods by Yan Hugman" width="450">
 
@@ -114,22 +114,27 @@ Download: [hugman-locks-cleaner-1.0.elemod](https://github.com/YanHugman/hugman-
 
 ---
 
-## Song Chain 1.1
+## Song Chain 1.2
 
 ### **A pattern chain you can finally edit and keep!** (only one for now)
 
-A song mode for Model:Samples OS 1.13. Put up to 64 patterns in a row, play
-them as a chain, and keep them with your project.
+Song Chain lets you save and edit both chains made the stock way and chains you build row by row in CONFIG > Song. A chain holds up to 64 patterns and is saved with the project.
 
 #### Install
 
 In elekloader, click "+ Add your own .elemod" and add both files:
-`hugman-song-chain-1.0.elemod` and `modkit-0.5.elemod` (modkit by drumkilla, needed for
+`hugman-song-chain-1.2.elemod` and `modkit-0.5.elemod` (modkit by drumkilla, needed for
 saving). Tick the mod and build the firmware.
 
-#### Make a song
+#### How to use
 
-Go to CONFIG > Song.
+Make a chain the usual way. To save it, hold LEVEL/DATA on the main screen: "Chain saved to song" appears. You can also save it while the chain is playing. A new save replaces the chain saved before. To save, the chain must have at least two patterns.
+
+<img src="media/song-chain-08.png" alt="Song Chain" width="200">
+
+As usual, when you select any pattern, the sequencer switches to playing the selected pattern. To start playing the saved chain again, hold [TRACK] on the main screen and push LEVEL/DATA. It starts from the first row after the current pattern ends.
+
+You can also edit the saved chain or build one from scratch: go to CONFIG > Song.
 
 <img src="media/song-chain-01.png" alt="Song Chain" width="200">
 
@@ -148,37 +153,15 @@ There are 64 rows, one pattern per row.
 <img src="media/song-chain-05.png" alt="Song Chain" width="200">
 
 - [FUNC] + [BACK] deletes the row where the cursor is.
-- [FUNC] + [REC] inserts an empty row where the cursor is. It does nothing
-  when the last row is in use.
+- [FUNC] + [REC] inserts an empty row where the cursor is. It does nothing when the last row is in use.
 
 <img src="media/song-chain-07.png" alt="Song Chain" width="200">
 
-- Empty rows are skipped when the song plays.
+- Empty rows are skipped when the chain plays.
 
-#### Play the song
+If you change the chain while it plays, start it again to hear the changes.
 
-On the main screen, hold [TRACK] and push LEVEL/DATA. The song starts after
-the current pattern ends, like a normal chain.
-
-Select any pattern to leave the song. Press [TRACK] + LEVEL/DATA again to
-start the song from the first row. If you change the song while it plays,
-start it again to hear the changes.
-
-#### Save a chain into the song
-
-Make a chain the usual way, then hold LEVEL/DATA on the main screen.
-"Chain saved to song" appears: the chain is saved to the song, overwriting the previous one. After that, you can edit it by hand in the Song menu.
-
-<img src="media/song-chain-08.png" alt="Song Chain" width="200">
-
-If only one
-pattern is playing, nothing happens.
-
-#### Saving
-
-Save the project and the song is saved with it. It also stays with the
-project when you back it up to your computer and load it back with Transfer.
-A new project starts with an empty song.
+The saved chain is stored with the project, so save the project to keep it. It also stays with the project when you back it up to your computer and load it back with Transfer. A new project starts with an empty chain.
 
 #### Works with
 
@@ -188,7 +171,7 @@ Works with all other mods in this repository.
 
 modkit-0.5.elemod is by drumkilla, included unchanged under the MIT license (see [LICENSE-modkit.txt](LICENSE-modkit.txt)).
 
-Download: [hugman-song-chain-1.1.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-song-chain-1.1.elemod), [modkit-0.5.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/modkit-0.5.elemod)
+Download: [hugman-song-chain-1.2.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-song-chain-1.2.elemod), [modkit-0.5.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/modkit-0.5.elemod)
 
 ## Recovery
 
