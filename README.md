@@ -32,7 +32,7 @@ All mods were tested on my own Model:Samples running OS 1.13.
 
 ## Mods
 
-### Project name 2.2
+### Project name 2.3
 
 The name of the current project is shown at the top left of the main screen as a number and a name (for example, 01:STOCK).
 
@@ -40,7 +40,7 @@ The name of the current project is shown at the top left of the main screen as a
 
 For a new, unsaved project only the name is shown, without a number.
 
-Download: [hugman-project-name-2.2.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-project-name-2.2.elemod)
+Download: [hugman-project-name-2.3.elemod](https://github.com/YanHugman/hugman-ms-mods/releases/latest/download/hugman-project-name-2.3.elemod)
 
 ---
 
